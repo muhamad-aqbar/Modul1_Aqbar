@@ -38,6 +38,10 @@
       </div>
     </section>
   </div>
+  <video controls width="480" loop>
+ <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+ Browser kamu tidak mendukung pemutaran video.
+ </video>
 </template>
 
 <script setup>
@@ -125,5 +129,11 @@
 .feature-desc {
   font-size: 0.95rem;
   color: #cf73c8;
+}
+
+video {
+ margin-top: 16px;
+ border-radius: 10px;
+ display: block;
 }
 </style>

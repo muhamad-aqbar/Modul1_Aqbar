@@ -48,8 +48,7 @@ const daftarProduk = [
   { id: 2, nama: 'BMW-e46', harga: 35000, gambar:
   'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNCXEO-RxvaXFXzNKvhP0elJd39A5Jc9NuNFOz1YN4lQ&s=10' },
   { id: 3, nama: 'BMW-m4', harga: 120000, gambar: 
-    'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSludwxe_o3kwxKtL4lQuE1CvbuLvYFGqvrzHBjoZbD0g&s=10'
-   },
+  'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSludwxe_o3kwxKtL4lQuE1CvbuLvYFGqvrzHBjoZbD0g&s=10'},
 ]
 </script>
 
