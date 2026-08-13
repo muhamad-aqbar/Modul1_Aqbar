@@ -73,4 +73,9 @@ const daftarProduk = [
   gap: 16px;
   flex-wrap: wrap;
 }
+
+.image {
+  height: 150px;
+  width: 250px;
+}
 </style>

@@ -18,6 +18,10 @@
     </section>
 
     <!-- FEATURE SECTION -->
+      <video controls width="480" loop>
+ <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+ Browser kamu tidak mendukung pemutaran video.
+ </video>
     <section class="features">
       <div class="feature-card">
         <div class="feature-icon">🚀</div>
@@ -38,10 +42,7 @@
       </div>
     </section>
   </div>
-  <video controls width="480" loop>
- <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
- Browser kamu tidak mendukung pemutaran video.
- </video>
+ 
 </template>
 
 <script setup>
@@ -135,5 +136,6 @@ video {
  margin-top: 16px;
  border-radius: 10px;
  display: block;
+ margin-left: 225px;
 }
 </style>
