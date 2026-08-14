@@ -19,13 +19,13 @@ const daftarTim = [
   },
   {
     id: 2,
-    nama: 'Raka Pratama',
+    nama: 'Wahdan Jay',
     jabatan: 'Manajer Operasional',
     foto: ''
   },
   {
     id: 3,
-    nama: 'Dinda Lestari',
+    nama: 'Kay',
     jabatan: 'Kurator Produk',
     foto: ''
   }
@@ -56,13 +56,11 @@ const daftarTim = [
         </p>
       </div>
 
-      <!-- <div class="cerita-kami__gambar">
+      <div class="cerita-kami__gambar img">
         <img
-        src="https://chatgpt.com/s/m_6a748545ca0c8191aa5ccbbfc3ad1e23
-       "
-          alt="Foto toko kami"
+          src="https://img.magnific.com/vektor-premium/desain-logo-dealer-mobil-teks_1234880-1950.jpg?semt=ais_hybrid&w=740&q=80" alt="Foto toko kami"
         />
-      </div> -->
+      </div>
     </section>
 
     <!-- Bagian Tim Kami -->

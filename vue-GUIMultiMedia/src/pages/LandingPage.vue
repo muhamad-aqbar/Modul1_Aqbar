@@ -1,4 +1,4 @@
-<!-- <template>
+ <!-- <template>
  <main>
  <h1>Selamat Datang di Onlineshop Sekolah</h1>
  <p>Belanja gampang, sekolah senang.</p>
@@ -18,36 +18,44 @@
     </section>
 
     <!-- FEATURE SECTION -->
-      <video controls width="480" loop>
+     <center>
+    <video controls width="480" loop>
  <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
  Browser kamu tidak mendukung pemutaran video.
  </video>
+ </center>
+
     <section class="features">
-      <div class="feature-card">
-        <div class="feature-icon">🚀</div>
-        <h3 class="feature-title">Cepat & Ringan</h3>
-        <p class="feature-desc">Performa optimal tanpa membebani perangkat pengguna.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">🎨</div>
-        <h3 class="feature-title">Desain Fleksibel</h3>
-        <p class="feature-desc">Tampilan mudah disesuaikan dengan kebutuhan proyek kalian.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">🔒</div>
-        <h3 class="feature-title">Aman & Terpercaya</h3>
-        <p class="feature-desc">Data pengguna dikelola dengan standar keamanan yang baik.</p>
-      </div>
+      <CardProps
+        v-for="feature in features"
+        :key="feature.title"
+        :icon="feature.icon"
+        :title="feature.title"
+        :desc="feature.desc"
+      />
     </section>
   </div>
- 
 </template>
 
 <script setup>
-// Tidak ada logic khusus untuk halaman ini,
-// RouterLink otomatis tersedia karena global component dari vue-router
+import CardProps from '../components/CardProps.vue'
+const features = [
+  {
+    icon: '🚀',
+    title: 'Cepat & Ringan',
+    desc: 'Performa optimal tanpa membebani perangkat pengguna.'
+  },
+  {
+    icon: '🎨',
+    title: 'Desain Fleksibel',
+    desc: 'Tampilan mudah disesuaikan dengan kebutuhan proyek kalian.'
+  },
+  {
+    icon: '🔒',
+    title: 'Aman & Terpercaya',
+    desc: 'Data pengguna dikelola dengan standar keamanan yang baik.'
+  }
+]
 </script>
 
 <style scoped>
@@ -102,40 +110,9 @@
   padding: 60px 20px;
 }
 
-.feature-card {
-  background:linear-gradient(rgb(83, 39, 83)40%, rgb(68, 26, 68) 60%,black 100%);
-  border-radius: 16px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  padding: 32px 24px;
-  width: 260px;
-  text-align: center;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.feature-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 20px rgba(46, 42, 42, 0.12);
-}
-
-.feature-icon {
-  font-size: 2rem;
-  margin-bottom: 12px;
-}
-
-.feature-title {
-  font-size: 1.2rem;
-  margin-bottom: 8px;
-}
-
-.feature-desc {
-  font-size: 0.95rem;
-  color: #cf73c8;
-}
-
 video {
  margin-top: 16px;
  border-radius: 10px;
  display: block;
- margin-left: 225px;
 }
-</style>
+</style> 
