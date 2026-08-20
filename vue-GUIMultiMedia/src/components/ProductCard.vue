@@ -2,7 +2,15 @@ src/components/ProductCard.vue (dikembangkan — lengkapi bagian bergaris)
 <script setup>
 import { ref } from 'vue'
  
-defineProps(['nama', 'harga', 'gambar'])
+const props = defineProps({
+  nama: String,
+  harga: Number,
+  gambar: String,
+  imgStyle: {
+    type: Object,
+    default: () => ({ width: '100%', height: '180px', objectFit: 'cover' })
+  }
+})
  
 const gambarDipilih = ref(null)
  
@@ -13,7 +21,7 @@ function bukaPreview(src) {
 function tutupPreview() {
   gambarDipilih.value = null
 }
-
+ 
 // --- bagian baru: efek suara ---
 function tambahKeKeranjang(nama) {
  const suara = new Audio('nikin-pop-up-something-160353.mp3')
@@ -24,7 +32,9 @@ function tambahKeKeranjang(nama) {
  
 <template>
   <div class="card">
-    <img :src="gambar" :alt="nama" @click="bukaPreview(gambar)" />
+    <div class="image-box">
+      <img :src="gambar" :alt="nama" :style="imgStyle" @click="bukaPreview(gambar)" />
+    </div>
     <h3>{{ nama }}</h3>
     <p>$ {{ harga.toLocaleString('id-ID') }}</p>
     <button @click="tambahKeKeranjang(nama)">Tambah ke Keranjang</button>
@@ -37,58 +47,43 @@ function tambahKeKeranjang(nama) {
  
 <style scoped>
 .card {
- border: 1px solid #ddd;
+ border: 1px solid #991515;
  border-radius: 10px;
  padding: 14px;
- width: 200px;
+ width: 380px;
  text-align: center;
+ display: flexbox;
+ 
+}
+.image-box {
+ width: 350px;
+ height: 250px;
+ overflow: hidden;
+ border-radius: 6px;
+ line-height: 0;
 }
 .card img {
+ display: block;
  width: 100%;
  border-radius: 6px;
 }
+ 
 .preview-overlay {
   position: fixed; top: 0; left: 0; width: 100%; height: 100%;
   background: rgba(0,0,0,0.7);
   display: flex; align-items: center; justify-content: center;
 }
 .preview-besar { max-width: 80%; max-height: 80%; border-radius: 8px; }
-
+ 
 button {
  margin-top: 8px;
  padding: 6px 12px;
  border: none;
  border-radius: 6px;
- background: #2E75B6;
+ background: #811616;
  color: white;
  cursor: pointer;
 }
-button:hover { background: #1F4E79; }
-
+button:hover { background: #886262; }
+ 
 </style>
-
-
-
-<!-- <script setup>
-defineProps(['nama', 'harga', 'gambar'])
-</script>
-<template>
- <div class="card">
- <img :src="gambar" :alt="nama" />
- <h3>{{ nama }}</h3>
- <p> {{ harga.toLocaleString('id-ID') }}</p>
- </div>
-</template>
-<style scoped>
-.card {
- border: 1px solid #ddd;
- border-radius: 10px;
- padding: 14px;
- width: 200px;
- text-align: center;
-}
-.card img {
- width: 100%;
- border-radius: 6px;
-}
-</style> -->
